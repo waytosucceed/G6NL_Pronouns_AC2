@@ -1,0 +1,132 @@
+[
+  {
+    "questionNo": 1,
+    "question": "A possessive pronoun is a word that replaces a noun and shows ownership.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Relative Pronouns represent a particular person or thing.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "The demonstrative pronouns are \"this,\" \"that,\" \"these,\" and \"whose.\"",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "“Himself” is an example of a reflexive pronoun.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Interrogative Pronouns are pronouns that are used to ask questions.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the personal pronoun in the sentence: <br>\"She gave him a book to read.\"",
+    "options": ["gave", "him", "book", "read"],
+    "correct": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Choose the possessive pronoun in the sentence: <br>\"The red bike is mine, not yours.\"",
+    "options": ["red", "mine", "not", "bike"],
+    "correct": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which is a possessive pronoun?",
+    "options": ["hers", "she", "herself", "they"],
+    "correct": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Identify the relative pronoun in the sentence: <br>\"The girl who won the race is my sister.\"",
+    "options": ["The", "is", "won", "who"],
+    "correct": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "Which sentence uses a relative pronoun correctly?",
+    "options": [
+      "This is the boy which plays piano.",
+      "This is the boy whose plays piano.",
+      "This is the boy who plays piano.",
+      "This is the boy whom plays piano."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Choose the reflexive pronoun: <br>\"She hurt herself while skating.\"",
+    "options": ["She", "hurt", "herself", "while"],
+    "correct": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Which sentence uses a reflexive pronoun incorrectly?",
+    "options": [
+      "\"They cooked the meal themselves.\"",
+      "\"I myself saw the accident.\"",
+      "\"The cat washed itself.\"",
+      "\"We gave himself a gift.\""
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the demonstrative pronoun: <br>\"Whose bag is this?\"",
+    "options": ["Whose", "bag", "this", "is"],
+    "correct": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Which word is a personal pronoun? <br>\"We will visit them tomorrow.\"",
+    "options": ["A) We", "B) visit", "C) them", "Both A & C"],
+    "correct": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the relative pronoun: <br>\"The book that you borrowed is due.\"",
+    "options": ["The", "that", "you", "due"],
+    "correct": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Fill in the blank with the most appropriate pronoun:<br> ___ is my best friend. We play together every day.",
+    "options": ["She", "Her", "Hers", "Herself"],
+    "correct": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blank with the most appropriate pronoun:<br> The teacher gave ___ a gold star for good behaviour.",
+    "options": ["I", "me", "my", "mine"],
+    "correct": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blank with the most appropriate pronoun:<br> The boy ___ won the race is my brother.",
+    "options": ["which", "who", "whose", "whom"],
+    "correct": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank with the most appropriate pronoun:<br> The book ___ you lent me is fascinating.",
+    "options": ["who", "whose", "that", "whom"],
+    "correct": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank with the most appropriate pronoun:<br> She baked the cake ___ for the party.",
+    "options": ["herself", "her", "she", "hers"],
+    "correct": 0
+  }
+]
